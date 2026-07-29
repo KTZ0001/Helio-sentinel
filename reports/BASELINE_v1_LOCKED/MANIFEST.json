@@ -1,0 +1,109 @@
+{
+  "tag": "baseline-v1-locked",
+  "frozen_at_utc": "2026-07-28T16:37:47Z",
+  "status": "LOCKED - reference baseline; do not edit in place",
+  "dataset": {
+    "file": "solexs-data/SoLEXS_dataset.parquet",
+    "sha256": "7b1247a3d4c6e337fed85e26f95a1c331907b5efdbdc165dfdaf2483527b24a5",
+    "total_samples": 21254400,
+    "null_samples": 1579548,
+    "null_fraction_pct": 7.4316,
+    "observed_days": 246,
+    "calendar_span_days": 274,
+    "span": [
+      "2024-07-01 00:00:00+00:00",
+      "2025-03-31 23:59:59+00:00"
+    ],
+    "parquet_created_by": "parquet-cpp-arrow version 19.0.1 (re-export, not a raw mission product)"
+  },
+  "engine_config": {
+    "features": {
+      "cadence": "10s",
+      "bg_window": "90min",
+      "smooth": "60s",
+      "ramp_window": "300s",
+      "chaos_window": "300s"
+    },
+    "classify": {
+      "min_sigma": 6.0,
+      "min_net": 8.0,
+      "unstable_enh": 3.0,
+      "unstable_net": 300.0,
+      "critical_net": 1500.0,
+      "onset_ramp": 0.04
+    },
+    "detect_events": {
+      "min_state": "PRE_ERUPTION",
+      "gap": "20min"
+    },
+    "event_reporting_floor_counts_per_s": 30,
+    "match_tolerance": "+/-15 min",
+    "coverage_tolerance": "as in score_nowcast.py COVER_TOL"
+  },
+  "results_per_class": {
+    "X": {
+      "covered_denominator": 27,
+      "in_span_denominator": 28,
+      "detected_covered": 25,
+      "detected_in_span": 25,
+      "TPR_covered_basis": 92.5926,
+      "TPR_in_span_basis": 89.2857
+    },
+    "M": {
+      "covered_denominator": 620,
+      "in_span_denominator": 685,
+      "detected_covered": 451,
+      "detected_in_span": 451,
+      "TPR_covered_basis": 72.7419,
+      "TPR_in_span_basis": 65.8394
+    },
+    "C": {
+      "covered_denominator": 2825,
+      "in_span_denominator": 3159,
+      "detected_covered": 1026,
+      "detected_in_span": 1026,
+      "TPR_covered_basis": 36.3186,
+      "TPR_in_span_basis": 32.4786
+    }
+  },
+  "false_alarms": {
+    "n_detections_at_floor30": 1477,
+    "n_unmatched": 67,
+    "observed_days": 246,
+    "FAR_per_day": 0.272358,
+    "FAR_pct_of_detections": 4.5362,
+    "arithmetic": "67 unmatched / 246 observed days = 0.272358/day"
+  },
+  "artifact_hashes": {
+    "catalog_scored.csv": "b512c7e7d49ec12421bd7c7d5c0e2dda748d879372d2e4c940de1093f1be1141",
+    "threshold_sweep.csv": "d8b05368309fa0d063f82d8b753ec8d37ff63baa29d3ce70587e43011be48c69",
+    "duplicate_windows.csv": "fd101dc8942ec171e402035d28302baebc2188f543002a7de1d5c5594f8fe2f2",
+    "detected_events_full.csv": "3aa269a9194cc9be8c18f0b361457486a15b66e5fab176945504a3a8d4820923",
+    "nowcast.py": "12041f8c98951be1303505ac591ce9887131bee1c82b9a6bf0fc0b4ee31c5889",
+    "score_nowcast.py": "116e02a7830d9adb8d9381f13c9c8e22f335d3ef0b398839b87820bd2d6e1cd7",
+    "dedup_scan.py": "0e951f144a69048c41e7b3186d27a89eb868f492c7210d286fb5d08a4d4b98f8",
+    "solexs_loader.py": "0c09b31d2fc2362c335f19175c8fec1905797c1da442a40dfc69137d0657488d"
+  },
+  "known_artifacts": {
+    "duplicate_windows": "see duplicate_windows.csv - 35 h across 4 day-pairs, each an exact 24 h replay; INCLUDED in these locked numbers",
+    "denominator_note": "see DENOMINATOR_NOTE.md"
+  },
+  "reproduction_check": {
+    "expected": {
+      "X_detected": 25,
+      "X_covered": 27,
+      "X_in_span": 28,
+      "M_detected": 451,
+      "M_covered": 620,
+      "C_detected": 1026,
+      "C_covered": 2825,
+      "FAR_per_day": 0.2724,
+      "n_false_alarms": 67,
+      "n_detections": 1477,
+      "observed_days": 246,
+      "total_samples": 21254400
+    },
+    "drift_detected": [],
+    "all_locked_numbers_reproduced": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "acquisitions": [
+    {
+      "file": "HLS_20260602_000007_43187sec_lev1_V111.zip",
+      "sha256": "9727fd41713ff64f6c4fafd60acf7ff8025bfcbf6641f293bb37ee0cf7f698e5",
+      "issdc_naming": true,
+      "pradan_date_layout": true,
+      "tag": "PRADAN_DIRECT",
+      "n_entries": 22
+    },
+    {
+      "file": "HLS_20260602_115954_43200sec_lev1_V111.zip",
+      "sha256": "3f988dab539b2dceac8b3b84f6e74a0b15bf33d5b173fbddbabe09c9d2309079",
+      "issdc_naming": true,
+      "pradan_date_layout": true,
+      "tag": "PRADAN_DIRECT",
+      "n_entries": 22
+    }
+  ],
+  "tag": "PRADAN_DIRECT",
+  "utc_date_from_data": "2026-06-02",
+  "span_hours": 23.994,
+  "solexs_paired": true,
+  "catalogue": "HEK cache (hek_20260602.csv), C-inclusive"
+}

@@ -1,0 +1,12 @@
+{
+  "file": "HLS_20251111_000005_43194sec_lev1_V311.zip",
+  "sha256": "4ca8e7ccac62301d79243f390d69f2d9100bc7f7fbf1db72991b901a6eacc955",
+  "issdc_naming": true,
+  "pradan_date_layout": true,
+  "tag": "PRADAN_DIRECT",
+  "n_entries": 22,
+  "utc_date_from_data": "2025-11-11",
+  "span_hours": 11.998,
+  "solexs_paired": false,
+  "catalogue": "HEK cache (hek_20251111.csv), C-inclusive"
+}

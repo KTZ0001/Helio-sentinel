@@ -1,0 +1,24 @@
+{
+  "features": {
+    "cadence": "10s",
+    "bg_window": "90min",
+    "smooth": "60s",
+    "ramp_window": "300s",
+    "chaos_window": "300s"
+  },
+  "classify": {
+    "min_sigma": 6.0,
+    "min_net": 8.0,
+    "unstable_enh": 3.0,
+    "unstable_net": 300.0,
+    "critical_net": 1500.0,
+    "onset_ramp": 0.04
+  },
+  "detect_events": {
+    "min_state": "PRE_ERUPTION",
+    "gap": "20min"
+  },
+  "event_reporting_floor_counts_per_s": 30,
+  "match_tolerance": "+/-15 min",
+  "coverage_tolerance": "as in score_nowcast.py COVER_TOL"
+}

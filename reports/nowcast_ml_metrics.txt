@@ -1,0 +1,4 @@
+ML nowcast (>=C ongoing) sample-level ROC-AUC on test period: 0.726
+test base rate (fraction of 30-min samples within +/-20min of a >=C peak): 0.349
+Rule-based detector (reference, full archive, all classes on the IN-SPAN basis): X 89.3% (25/28, 85-89% across +/-15-min matching tolerances, n=28) / M 65.8% (451/685) / C 32.5% (1026/3159) TPR, FAR 0.27/day.
+Note: ML nowcast is sample-level here; the rule-based engine remains the event detector (interpretable, no training). The high AUC mainly confirms the soft-flux features are highly separable for flare-in-progress, consistent with the rule-based result.

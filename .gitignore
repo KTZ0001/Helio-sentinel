@@ -1,0 +1,39 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# --- Raw mission data (too large for GitHub; fetch from PRADAN / NOAA) ---
+goes_xrs/
+solexs-data/
+AL1_SLX_L1_*/
+hel1os.csv
+*.zip
+*.nc
+*.parquet
+*.gz
+
+# --- Large intermediate artifacts ---
+reports/_ga_feat.pkl
+*.npy
+
+# --- Logs ---
+*.log
+*.log.txt
+processing.log.txt
+vite_dev.log
+
+# --- Local tooling / editor ---
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
